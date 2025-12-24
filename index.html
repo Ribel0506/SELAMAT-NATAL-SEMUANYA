@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The North Star Ambition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Audio Background -->
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/11/28/audio_1e6f5c4768.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <!-- Salju Melayang di Background -->
+        <div class="background-snow" id="backgroundSnow"></div>
+        
+        <!-- Amplop Mewah -->
+        <div class="envelope" id="envelope">
+            <div class="envelope-back">
+                <!-- Border Emas Berkilau -->
+                <div class="gold-border"></div>
+                
+                <!-- Hiasan Sudut Amplop -->
+                <div class="envelope-corner corner-tl">🎄</div>
+                <div class="envelope-corner corner-tr">🎄</div>
+                <div class="envelope-corner corner-bl">⭐</div>
+                <div class="envelope-corner corner-br">⭐</div>
+                
+                <!-- Pita Tengah dengan Tulisan MERRY CHRISTMAS -->
+                <div class="envelope-ribbon">
+                    <div class="ribbon-left"></div>
+                    <div class="ribbon-center">
+                        <div class="ribbon-text">MERRY CHRISTMAS</div>
+                        <div class="ribbon-shine"></div>
+                    </div>
+                    <div class="ribbon-right"></div>
+                </div>
+                
+                <!-- Candy Cane Dekorasi -->
+                <div class="envelope-candy candy-1">🍬</div>
+                <div class="envelope-candy candy-2">🍬</div>
+                <div class="envelope-candy candy-3">🍬</div>
+                <div class="envelope-candy candy-4">🍬</div>
+                
+                <!-- Santa Claus -->
+                <div class="envelope-santa">🎅</div>
+                
+                <!-- Bel Natal -->
+                <div class="envelope-bell bell-1">🔔</div>
+                <div class="envelope-bell bell-2">🔔</div>
+                
+                <!-- Snowflakes di Amplop -->
+                <div class="envelope-snowflake sf-1">❄️</div>
+                <div class="envelope-snowflake sf-2">❄️</div>
+                <div class="envelope-snowflake sf-3">❄️</div>
+                <div class="envelope-snowflake sf-4">❄️</div>
+                <div class="envelope-snowflake sf-5">❄️</div>
+                <div class="envelope-snowflake sf-6">❄️</div>
+                
+                <!-- Gift Box -->
+                <div class="envelope-gift gift-1">🎁</div>
+                <div class="envelope-gift gift-2">🎁</div>
+                
+                <!-- Holly -->
+                <div class="envelope-holly holly-1">🎄</div>
+                <div class="envelope-holly holly-2">🎄</div>
+            </div>
+            
+            <!-- Flap Amplop -->
+            <div class="envelope-flap">
+                <div class="flap-star">⭐</div>
+                <div class="flap-ornament">✨</div>
+            </div>
+            
+            <!-- Glitter Effect -->
+            <div class="glitter" id="glitter"></div>
+            
+            <!-- Falling Stars Decoration -->
+            <div class="envelope-falling-stars" id="envelopeFallingStars"></div>
+            
+            <!-- Twinkling Lights Decoration -->
+            <div class="envelope-twinkling-lights" id="envelopeTwinklingLights"></div>
+            
+            <!-- Sparkle Burst Effect -->
+            <div class="envelope-sparkle-burst" id="envelopeSparkle"></div>
+            
+            <!-- Label Klik -->
+            <div class="envelope-label">
+                <p>✨ Klik untuk membuka ✨</p>
+            </div>
+        </div>
+
+        <!-- Input Nama -->
+        <div class="input-section" id="inputSection">
+            <h2>✨ Masukkan Nama Tujuan ✨</h2>
+            <input type="text" id="nameInput" placeholder="Ketik nama di sini..." maxlength="20">
+            <button id="submitBtn">Lanjutkan</button>
+        </div>
+
+        <!-- Surat/Kartu -->
+        <div class="letter" id="letter">
+            <!-- Border Emas Berkilau -->
+            <div class="golden-ribbon"></div>
+            <div class="ribbon-bow">🎀</div>
+            
+            <!-- Ornamen Natal di Sudut -->
+            <div class="christmas-ornament ornament-top-left">🔔</div>
+            <div class="christmas-ornament ornament-top-right">🎁</div>
+            <div class="christmas-ornament ornament-bottom-left">⛄</div>
+            <div class="christmas-ornament ornament-bottom-right">🕯️</div>
+            
+            <!-- Candy Cane -->
+            <div class="candy-cane candy-left">🍬</div>
+            <div class="candy-cane candy-right">🍬</div>
+            
+            <!-- Sinterklaas Hat -->
+            <div class="sinterklaas-hat hat-left">🎅</div>
+            <div class="sinterklaas-hat hat-right">🎅</div>
+            
+            <div class="letter-content">
+                <!-- Pohon Natal Mini -->
+                <div class="mini-tree-left">🎄</div>
+                <div class="mini-tree-right">🎄</div>
+                
+                <!-- Dekorasi Bintang -->
+                <div class="star-decoration" id="starDecoration"></div>
+                
+                <!-- Falling Stars Container -->
+                <div id="fallingStarsContainer"></div>
+                
+                <!-- Nama dalam Rasi Bintang -->
+                <div class="constellation-name" id="constellationName"></div>
+
+                <!-- Pesan -->
+                <div class="message-container">
+                    <div class="message-header">🌟 Selamat Natal 25 Desember 2025 🌟</div>
+                    <div class="message-text" id="messageText"></div>
+                    <div class="signature">
+                        <p>Semoga <span class="message-highlight">damai</span> dan <span class="message-highlight">kebahagiaan</span> menyertaimu selalu</p>
+                        <p><span class="christmas-emoji">🎄</span> Merry Christmas <span class="christmas-emoji">⭐</span></p>
+                        <p class="date">25 Desember 2025</p>
+                        <div class="creator-credit">
+                            <p class="created-by">✨ Karya ✨</p>
+                            <p class="creator-name">Ribel Antonius Sitinjak</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Salju Jatuh -->
+                <div id="snowContainer"></div>
+            </div>
+        </div>
+
+        <!-- Background Stars -->
+        <canvas id="starsCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
